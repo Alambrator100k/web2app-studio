@@ -608,10 +608,15 @@
             '<h3>تطبيقك جاهز!</h3>' +
             '<p>هذه ملفات حقيقية تولدت الآن على جهازك. حمّلها وافحصها بنفسك.</p>' +
             '<div class="download-grid">' + parts.join('') + '</div>' +
-            '<div class="guide-box"><h4>📲 الطريق الأسرع إلى APK حقيقي</h4><ol>' +
+            '<div class="guide-box"><h4>🏭 الطريق الأسهل: ابنِ APK على GitHub مجانا</h4><ol>' +
+            '<li>افتح مستودع <a href="https://github.com/Alambrator100k/web2app-apk-builder" target="_blank" rel="noopener">Web2App APK Factory</a> واعمل Fork له (زر Fork أعلى الصفحة).</li>' +
+            '<li>في نسختك افتح تبويب <code>Actions</code>، اختر <code>بناء APK</code> ثم اضغط <code>Run workflow</code> واملأ بيانات تطبيقك.</li>' +
+            '<li>خلال دقائق حمّل ملف APK من قسم <code>Artifacts</code> أو <code>Releases</code> وثبّته على جهازك مباشرة. 🎉</li>' +
+            '</ol></div>' +
+            '<div class="guide-box"><h4>📲 أو للنشر على Google Play (AAB موقّع)</h4><ol>' +
             '<li>فك ضغط حزمة <code>PWA.zip</code> وارفعها على أي استضافة HTTPS (أسهلها: اسحب المجلد في <code>netlify.com/drop</code>).</li>' +
             '<li>افتح <code>pwabuilder.com</code> والصق رابط موقعك الجديد واضغط Start.</li>' +
-            '<li>اختر حزمة <code>Android</code> وحمّل ملف APK/AAB موقّعا وجاهزا للنشر. 🎉</li>' +
+            '<li>اختر حزمة <code>Android</code> وحمّل ملف AAB موقّعا وجاهزا للنشر.</li>' +
             '</ol></div>' +
             '<div class="guide-box"><h4>🤖 أو ابنِ APK بنفسك (تحكم كامل)</h4><ol>' +
             '<li>فك ضغط <code>Android.zip</code> وافتح المجلد في <code>Android Studio</code>.</li>' +
