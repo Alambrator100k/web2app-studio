@@ -167,18 +167,18 @@
      */
     async function buildAll(cfg, log) {
         const t0 = performance.now();
-        log('🚀 بدء البناء: ' + cfg.appName, 'info');
+        log('بدء البناء: ' + cfg.appName, 'info');
         log('التحقق من الإعدادات…', 'dim');
         const pkg = W2AGen.sanitizePackageId(cfg.packageId, cfg.url);
         cfg.packageId = pkg;
-        log('✔ الحزمة: ' + pkg + ' | الإصدار: ' + (cfg.versionName || '1.0.0'), 'ok');
+        log('الحزمة: ' + pkg + ' | الإصدار: ' + (cfg.versionName || '1.0.0'), 'ok');
 
         /* icons */
         log('توليد الأيقونات بكل المقاسات…', 'dim');
         const iconFiles = await renderIconAssets(cfg.icon, (d, t) => {
             log('  أيقونة ' + d + '/' + t, 'dim');
         });
-        log('✔ تم توليد ' + iconFiles.length + ' أيقونة PNG حقيقية', 'ok');
+        log('تم توليد ' + iconFiles.length + ' أيقونة PNG حقيقية', 'ok');
 
         const result = { iconFiles, pwaZip: null, androidZip: null, pwaFiles: null, androidFiles: null };
 
@@ -186,16 +186,16 @@
             log('توليد ملفات PWA (manifest + service worker + shell)…', 'dim');
             result.pwaFiles = W2AGen.generatePWA(cfg, iconFiles);
             result.pwaZip = W2AZip.createZip(result.pwaFiles.map(f => ({ name: f.name || f.path, data: f.data || f.bytes })));
-            log('✔ حزمة PWA جاهزة: ' + result.pwaFiles.length + ' ملف (' + fmtBytes(result.pwaZip.length) + ')', 'ok');
+            log('حزمة PWA جاهزة: ' + result.pwaFiles.length + ' ملف (' + fmtBytes(result.pwaZip.length) + ')', 'ok');
         }
         if (cfg.platforms.android) {
             log('توليد مشروع أندرويد (Java + Gradle + الموارد)…', 'dim');
             result.androidFiles = W2AGen.generateAndroid(cfg, iconFiles);
             result.androidZip = W2AZip.createZip(result.androidFiles.map(f => ({ name: f.name || f.path, data: f.data || f.bytes })));
-            log('✔ مشروع أندرويد جاهز: ' + result.androidFiles.length + ' ملف (' + fmtBytes(result.androidZip.length) + ')', 'ok');
+            log('مشروع أندرويد جاهز: ' + result.androidFiles.length + ' ملف (' + fmtBytes(result.androidZip.length) + ')', 'ok');
         }
         const dt = Math.round(performance.now() - t0);
-        log('🎉 اكتمل البناء في ' + (dt / 1000).toFixed(2) + ' ثانية', 'info');
+        log('اكتمل البناء في ' + (dt / 1000).toFixed(2) + ' ثانية', 'info');
         return result;
     }
 
