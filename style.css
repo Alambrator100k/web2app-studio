@@ -624,3 +624,16 @@ input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer;
 /* reveal on scroll */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.visible { opacity: 1; transform: none; }
+
+/* inline SVG icons */
+.ic-svg { width: 1.15em; height: 1.15em; stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.2em; flex: none; }
+.logo-icon .ic-svg { width: 20px; height: 20px; color: #fff; vertical-align: 0; }
+.feature-icon .ic-svg { width: 22px; height: 22px; vertical-align: 0; }
+.honest .big .ic-svg { width: 40px; height: 40px; vertical-align: 0; }
+.result-icon .ic-svg { width: 40px; height: 40px; color: #fff; vertical-align: 0; }
+.platform-card .ic .ic-svg, .download-card .ic .ic-svg { width: 28px; height: 28px; vertical-align: 0; }
+.platform-card .check .ic-svg { width: 14px; height: 14px; vertical-align: 0; }
+.step-dot .n .ic-svg { width: 14px; height: 14px; vertical-align: -0.1em; }
+.toast .ic-svg { vertical-align: -0.25em; margin-inline-end: 4px; }
+.theme-toggle .ic-svg { width: 18px; height: 18px; vertical-align: -0.2em; }
+.mobile-menu-btn .ic-svg { width: 22px; height: 22px; vertical-align: -0.25em; }
