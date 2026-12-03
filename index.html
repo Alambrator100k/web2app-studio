@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web2App Studio | حوّل أي موقع إلى تطبيق حقيقي</title>
+    <meta name="description" content="حوّل أي رابط إلى تطبيق حقيقي: PWA قابل للتثبيت ومشروع أندرويد كامل، بملفات جاهزة للتحميل فورا. بدون سيرفرات وبدون تسجيل." />
+    <meta name="theme-color" content="#6c5ce7" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%236c5ce7'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'>W</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ================= Header ================= -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a class="logo" href="#hero">
+                <span class="logo-icon">📱</span>
+                <span>Web2App <em>Studio</em></span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#steps">كيف يعمل</a>
+                <a href="#features">المميزات</a>
+                <a href="#faq">الأسئلة الشائعة</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل المظهر">🌙</button>
+                <button class="btn-primary open-builder" style="padding:10px 24px;font-size:0.88rem;">🚀 ابدأ الآن</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="toast-container" id="toastContainer" role="status" aria-live="polite"></div>
+
+    <!-- ================= Hero ================= -->
+    <section class="hero" id="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="hero-badge">⚡ مولّد حقيقي: ملفات فعلية جاهزة للتحميل</div>
+                <h1>حوّل <span class="grad">أي موقع</span> إلى تطبيق حقيقي في دقائق</h1>
+                <p class="lead">
+                    أدخل رابط موقعك، خصص أيقونته وألوانه، واضغط بناء. ستحصل فورا على تطبيق ويب
+                    قابل للتثبيت (PWA) ومشروع أندرويد كامل جاهز للبناء، وكل شيء يعمل داخل متصفحك
+                    بدون سيرفرات وبدون تسجيل.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary open-builder">🚀 أنشئ تطبيقك الآن</button>
+                    <a class="btn-secondary" href="#steps">كيف يعمل؟</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat"><div class="num" data-count="10">0</div><div class="lbl">خطوات بسيطة</div></div>
+                    <div class="hero-stat"><div class="num" data-count="40" data-suffix="+">0</div><div class="lbl">ملفا حقيقيا بالمشروع</div></div>
+                    <div class="hero-stat"><div class="num" data-count="100" data-suffix="%">0</div><div class="lbl">مجاني وبلا سيرفر</div></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone" aria-hidden="true">
+                    <div class="phone-screen">
+                        <div class="phone-splash" id="phoneSplash">
+                            <div class="app-icon">W</div>
+                            <div class="app-name">تطبيقي</div>
+                            <div class="spinner"></div>
+                        </div>
+                        <div class="phone-site">
+                            <div class="bar w60"></div>
+                            <div class="bar w80"></div>
+                            <div class="block accent"></div>
+                            <div class="bar w40"></div>
+                            <div class="block"></div>
+                            <div class="bar w80"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Steps ================= -->
+    <section class="section" id="steps">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2 class="section-title">كيف يعمل؟</h2>
+                <p class="section-sub">أربع خطوات تفصلك عن تطبيقك، والمعالج يرشدك في كل خطوة</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card reveal">
+                    <div class="step-num">1</div>
+                    <h3>أدخل الرابط</h3>
+                    <p>ضع رابط موقعك، وسنجلب أيقونته ونقترح اسما وحزمة تلقائيا مع معاينة حية.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-num">2</div>
+                    <h3>خصص كل شيء</h3>
+                    <p>الأيقونة، الألوان، الشاشة الافتتاحية، الصلاحيات، وميزات التطبيق، كلها بيدك.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-num">3</div>
+                    <h3>ابنِ التطبيق</h3>
+                    <p>بضغطة واحدة نولّد الملفات الحقيقية أمامك: PWA كامل ومشروع أندرويد جاهز.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-num">4</div>
+                    <h3>حمّل وانشر</h3>
+                    <p>ثبّت الـ PWA مباشرة، أو حوّله إلى APK عبر PWABuilder، أو ابنه في Android Studio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Features ================= -->
+    <section class="section" id="features" style="padding-top:0;">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2 class="section-title">مميزات حقيقية، ليست واجهة تمثيلية</h2>
+                <p class="section-sub">كل ما تراه هنا يعمل فعلا داخل متصفحك</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">📦</div>
+                    <h3>ملفات حقيقية للتحميل</h3>
+                    <p>البناء ينتج ملفات مشروع فعلية مضغوطة بصيغة ZIP، تفتحها وتستخدمها مباشرة.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">📲</div>
+                    <h3>PWA قابل للتثبيت</h3>
+                    <p>ملف manifest كامل مع أيقونات maskable و service worker يجتاز فحص التثبيت.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🤖</div>
+                    <h3>مشروع أندرويد كامل</h3>
+                    <p>مشروع Android Studio بلغة Java: WebView متقدم، إشعارات، رفع وتنزيل ملفات.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🎨</div>
+                    <h3>استوديو أيقونات</h3>
+                    <p>ارفع صورتك أو ولّد أيقونة بحرف تطبيقك بأشكال وتدرجات جاهزة، بكل المقاسات.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🌐</div>
+                    <h3>APK عبر السحابة</h3>
+                    <p>خطوة أخيرة ترشدك لتحويل الـ PWA إلى APK/AAB موقّع مجانا عبر PWABuilder.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">⚡</div>
+                    <h3>سريع وخفيف</h3>
+                    <p>لا تسجيل ولا انتظار: كل المعالجة تتم على جهازك خلال ثوان، حتى دون اتصال.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🔒</div>
+                    <h3>خصوصية كاملة</h3>
+                    <p>لا نرسل بياناتك لأي سيرفر. رابطك وإعداداتك وملفاتك تبقى على جهازك.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🔗</div>
+                    <h3>مشاركة الإعدادات</h3>
+                    <p>رابط واحد يحفظ كل إعدادات مشروعك لمشاركته أو استكماله لاحقا.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Honesty strip ================= -->
+    <section class="section" style="padding-top:0;">
+        <div class="container">
+            <div class="honest reveal">
+                <div class="big">💡</div>
+                <div>
+                    <h3>شفافية كاملة: كيف تحصل على ملف APK النهائي؟</h3>
+                    <p>
+                        المتصفح لا يستطيع ترجمة ملف APK بنفسه، لذلك نوفر لك طريقين حقيقيين:
+                        الأول تثبيت الـ PWA مباشرة من المتصفح كتطبيق مستقل بملء الشاشة،
+                        والثاني تمرير الحزمة الجاهزة إلى باني سحابي مجاني مثل PWABuilder أو فتحها
+                        في Android Studio لتحصل على APK/AAB موقّع. نجهّز لك كل الملفات المطلوبة
+                        بحيث تكون الخطوة الأخيرة دقائق فقط.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq" style="padding-top:0;">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2 class="section-title">الأسئلة الشائعة</h2>
+                <p class="section-sub">إجابات صريحة عن أكثر ما يهمك</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-q">هل الملفات المولدة حقيقية فعلا؟<span class="chev">▼</span></button>
+                    <div class="faq-a"><div class="faq-a-inner">
+                        نعم. عند الضغط على "بناء" يولّد الموقع ملفات مشروع كاملة أمامك (manifest و service worker
+                        وأكواد Java وملفات Gradle والأيقونات بكل المقاسات) ويضغطها في ملف ZIP حقيقي يمكنك تحميله
+                        وفحصه وفتحه مباشرة. لا يوجد أي محاكاة.
+                    </div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">كيف أحصل على ملف APK جاهز للتثبيت؟<span class="chev">▼</span></button>
+                    <div class="faq-a"><div class="faq-a-inner">
+                        لديك طريقان: الأسهل بدون برامج هو رفع حزمة الـ PWA على أي استضافة HTTPS ثم فتح
+                        pwabuilder.com ولصق الرابط لتحصل على APK/AAB موقّع خلال دقائق. والطريق الاحترافي
+                        هو فتح مشروع الأندرويد المولّد في Android Studio والضغط على Build APK.
+                    </div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">لماذا يظهر موقعي صفحة "تعذر العرض" داخل الـ PWA؟<span class="chev">▼</span></button>
+                    <div class="faq-a"><div class="faq-a-inner">
+                        بعض المواقع تمنع فتحها داخل إطار (iframe) عبر ترويسة X-Frame-Options. في هذه الحالة
+                        يعرض التطبيق صفحة بديلة فيها زر لفتح الموقع مباشرة. الحل الكامل هو استخدام مشروع
+                        أندرويد WebView الذي لا يخضع لهذا القيد.
+                    </div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">هل أحتاج خبرة برمجية؟<span class="chev">▼</span></button>
+                    <div class="faq-a"><div class="faq-a-inner">
+                        لا. المعالج يملأ كل شيء تلقائيا ويقترح قيما جاهزة. الخيارات المتقدمة موجودة لمن يريد
+                        التحكم الكامل، لكنها اختيارية تماما.
+                    </div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">هل بياناتي آمنة؟<span class="chev">▼</span></button>
+                    <div class="faq-a"><div class="faq-a-inner">
+                        تماما. الموقع يعمل بالكامل داخل متصفحك: لا سيرفر، لا تسجيل، لا تتبع. رابط موقعك
+                        وإعداداتك وأيقونتك لا تغادر جهازك أبدا.
+                    </div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">هل يمكنني نشر التطبيق على Google Play؟<span class="chev">▼</span></button>
+                    <div class="faq-a"><div class="faq-a-inner">
+                        نعم. ملف AAB الذي تحصل عليه من PWABuilder أو Android Studio موقّع وجاهز للرفع على
+                        Google Play Console (يتطلب حساب مطور برسوم 25 دولارا تدفع مرة واحدة لجوجل).
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Footer ================= -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo" href="#hero" style="font-size:1rem;">
+                <span class="logo-icon" style="width:30px;height:30px;font-size:0.9rem;">📱</span>
+                <span>Web2App <em>Studio</em></span>
+            </a>
+            <p>صُنع بحب في مصر 🇪🇬 يعمل بالكامل داخل متصفحك</p>
+            <div class="made">
+                <button class="btn-ghost open-builder">أنشئ تطبيقك 🚀</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= Builder overlay ================= -->
+    <div class="builder-overlay" id="builderOverlay" role="dialog" aria-modal="true" aria-label="منشئ التطبيقات">
+        <div class="builder">
+            <div class="builder-head">
+                <h2><span class="logo-icon" style="width:30px;height:30px;font-size:0.9rem;">📱</span> منشئ التطبيقات</h2>
+                <button class="builder-close" id="closeBuilder">✕ إغلاق</button>
+            </div>
+            <div class="stepper" id="stepper" role="tablist"></div>
+            <div class="step-content" id="stepContent"></div>
+            <div class="builder-foot" id="builderFoot"></div>
+        </div>
+    </div>
+
+    <script src="zip.js"></script>
+    <script src="generators.js"></script>
+    <script src="studio.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
